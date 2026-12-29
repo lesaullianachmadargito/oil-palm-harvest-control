@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kendali panen kelapa sawit | Les' Aullian Achmad Argito</title>
+<meta name="description" content="Rencana panen besok pagi, uji ketepatan taksasi, rotasi setelah hujan, dan mutu ancak untuk satu afdeling kebun sawit.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/ikon.svg">
+<meta name="theme-color" content="#f5b800">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="lewati" href="#besok">Langsung ke rencana panen</a>
+<header><div class="isi">
+  <h1>Kendali panen kelapa sawit</h1>
+  <p>Satu afdeling fiktif, 36 blok, 50 pemanen, catatan panen simulasi Oktober sampai Desember 2025. Hujan harian dan sembilan taksasi pembanding memakai data asli.</p>
+  <nav aria-label="Bagian"><a href="#besok">Besok pagi</a><a href="#taksasi">Taksasi</a><a href="#rotasi">Rotasi</a><a href="#ancak">Ancak</a><a href="#aturan">Aturan kerja</a><a href="#berkas">Berkas</a></nav>
+</div></header>
+<main>
+<section id="besok" class="isi">
+  <h2>Rencana panen besok pagi</h2>
+  <p>Isi hasil sampel sore. Lembar ini menghitung tonase, tenaga, dan truk sebelum apel. Contoh: Jumat 2 Januari 2026, dimulai dari sisa blok C2.</p>
+  <form id="masukan" autocomplete="off"></form>
+  <p id="jawab" aria-live="polite"></p>
+  <div class="gulir"><table id="tabel"></table></div>
+  <div class="tombol"><button type="button" id="cetak">Cetak lembar apel</button><button type="button" id="ulang">Kembalikan contoh</button></div>
+</section>
+<section id="taksasi" class="isi">
+  <h2>Taksasi meleset 5% belum tentu salah hitung</h2>
+  <p>Sampel 5% pada satu blok biasanya hanya menemukan 20 sampai 50 tandan matang. Dengan jumlah sekecil itu, selisih 14% bisa muncul walaupun mandor menghitung dengan benar.</p>
+  <div class="dua">
+    <figure><figcaption><b>Lima dari sembilan taksasi terbit melewati 5%, tetapi tidak satu pun melewati galat sampelnya.</b> Titik hitam selisih realisasi, batang abu-abu dua galat baku.</figcaption><div id="g1"></div></figure>
+    <figure><figcaption><b>Digabung per kemandoran, salah hitung terlihat pada minggu kedua.</b> Sampel kemandoran 2 terlalu tinggi 12%. Dalam simulasi ini penghitungnya memilih baris dekat jalan.</figcaption><div id="g2"></div></figure>
+  </div>
+</section>
+<section id="rotasi" class="isi">
+  <h2>Hujan memundurkan rotasi, lalu brondolan berjatuhan</h2>
+  <p id="r1"></p>
+  <figure><div class="gulir"><div id="g3" class="lebar"></div></div></figure>
+  <div class="gulir"><table id="t3"></table></div>
+  <p class="kecil">Rata-rata 20 ulangan atas hujan yang sama. Laju kerja saat hujan dan bagian brondolan yang tidak terkutip merupakan anggapan model, jadi angka ini harus diganti dengan catatan kebun sebelum dipakai.</p>
+</section>
+<section id="ancak" class="isi">
+  <h2>Datangi sebelas ancak lebih dulu</h2>
+  <p id="a1"></p>
+  <figure><div class="gulir"><div id="g4" class="lebar"></div></div></figure>
+</section>
+<section id="aturan"><div class="isi">
+  <h2>Aturan kerja asisten</h2>
+  <dl>
+    <div><dt>Sore sebelum panen</dt><dd>Ambil baris sampel dari nomor acak, bukan dari pinggir jalan. Tulis taksasi bersama rentangnya, lalu pesan truk untuk angka tengah.</dd></div>
+    <div><dt>Apel pagi</dt><dd>Mulai dari blok yang paling lama belum dipanen. Bila hujan memotong laju kerja, pindahkan blok terakhir ke hari berikutnya, jangan memotong pemeriksaan ancak.</dd></div>
+    <div><dt>Siang di ancak</dt><dd>Periksa sembilan pemanen, sepuluh TBS per orang. Dampingi pemanen yang batas bawahnya melewati dua butir per TBS.</dd></div>
+    <div><dt>Hari Sabtu</dt><dd>Jumlahkan sampel dan janjang tiap kemandoran. Hitung ulang bersama mandor bila kelebihannya melewati tiga galat baku.</dd></div>
+    <div><dt>Setelah hujan lebat</dt><dd>Bila ada blok yang lewat delapan hari, ajukan panen susulan hari Minggu dengan upah lembur sesuai aturan perusahaan.</dd></div>
+  </dl>
+</div></section>
+<section id="berkas" class="isi">
+  <h2>Berkas dan sumber</h2>
+  <ul class="unduh"><li><a href="files/kendali-panen.xlsx" download>Buku kerja Excel</a> 11 lembar, 3.389 rumus, 17 angka dicocokkan dengan Python</li><li><a href="files/laporan-panen.pdf">Laporan dua halaman</a> PDF, A4</li><li><a href="https://github.com/lesaullianachmadargito/oil-palm-harvest-control">Kode dan data</a> Python, CSV</li><li><a href="https://lesaullianachmadargito.github.io/oil-palm-agronomy-control/">Kendali agronomi</a> proyek pasangan: pupuk, daun, dan hama</li></ul>
+  <ul class="sumber">
+    <li>Lubis R.E., Lontoh A.P. 2016. Bul. Agrohorti 4(2): 144-154. Taksasi Kebun Adolina, kapasitas 1.200 kg per pemanen.</li>
+    <li>Simanjuntak H., Yahya S. 2018. Bul. Agrohorti 6(2): 241-249. Taksasi Kebun Tinjowan, toleransi 5%.</li>
+    <li>Fackrurrozi dkk. 2019. Bul. Agrohorti 7(3): 319-328. Taksasi Kebun Rambutan, toleransi 5%, sampel 3 sampai 5%.</li>
+    <li>Bul. Agrohorti 5(3): 301-308, 2017. Gunung Sari Estate: rotasi 6/7, dua butir brondolan per TBS, truk 8 ton.</li>
+    <li>NASA POWER, hujan harian MERRA-2 terkoreksi, titik 2,55 LS 104,55 BT, Banyuasin.</li>
+  </ul>
+</section>
+</main>
+<footer><div class="isi"><p>Dibuat oleh Les' Aullian Achmad Argito, S.T.P., Teknik Pertanian UGM. <a href="https://lesaullianachmadargito.github.io/">Portofolio lain</a> <a href="https://www.linkedin.com/in/lesaullianachmadargito">LinkedIn</a></p></div></footer>
+<div id="tip" hidden></div>
+<script src="data.js"></script><script src="grafik.js"></script><script src="app.js"></script>
+</body>
+</html>

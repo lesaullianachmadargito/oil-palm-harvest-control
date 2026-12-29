@@ -1,0 +1,114 @@
+{
+ "luas": 793.2,
+ "pokok": 105581,
+ "blok": 36,
+ "pemanen": 50,
+ "tbs_t": 3995,
+ "hari_panen": 79,
+ "terbit": {
+  "n": 9,
+  "lewat5": 5,
+  "lewat2": 0
+ },
+ "blok_uji": 342,
+ "blok_lewat5": 0.772,
+ "sampel_tengah": 38,
+ "galat_tengah": 0.143,
+ "mandor": [
+  {
+   "kemandoran": 1,
+   "blok": 114,
+   "terhitung": 4316,
+   "harapan": 4408.339,
+   "ragam": 3228.757,
+   "taksasi": 1336749.828,
+   "kg": 1366267,
+   "lebih": -0.021,
+   "z": -1.625
+  },
+  {
+   "kemandoran": 2,
+   "blok": 114,
+   "terhitung": 4794,
+   "harapan": 4271.683,
+   "ragam": 3119.316,
+   "taksasi": 1461366.437,
+   "kg": 1304356,
+   "lebih": 0.122,
+   "z": 9.352
+  },
+  {
+   "kemandoran": 3,
+   "blok": 114,
+   "terhitung": 4133,
+   "harapan": 4306.06,
+   "ragam": 3126.497,
+   "taksasi": 1253270.757,
+   "kg": 1302366,
+   "lebih": -0.04,
+   "z": -3.095
+  }
+ ],
+ "ketahuan_minggu_ke": {
+  "1": null,
+  "2": 2,
+  "3": null
+ },
+ "hujan_lebat": 17,
+ "jarak_rata": 9.7,
+ "lewat9": 0.499,
+ "jarak_max": 14,
+ "aturan": {
+  "biasa": {
+   "ulangan": 10.5,
+   "jarak_rata": 10.336,
+   "bagian_lewat_9": 0.583,
+   "jarak_max": 14.65,
+   "tbs_t": 4013.435,
+   "brondolan_hilang_t": 15.856,
+   "hk": 3682.4
+  },
+  "minggu": {
+   "ulangan": 10.5,
+   "jarak_rata": 7.845,
+   "bagian_lewat_9": 0.037,
+   "jarak_max": 10.4,
+   "tbs_t": 4058.001,
+   "brondolan_hilang_t": 9.518,
+   "hk": 3797.7
+  },
+  "tambah": {
+   "ulangan": 10.5,
+   "jarak_rata": 7.579,
+   "bagian_lewat_9": 0.036,
+   "jarak_max": 10.9,
+   "tbs_t": 4086.191,
+   "brondolan_hilang_t": 9.023,
+   "hk": 3940.4
+  }
+ },
+ "menang": {
+  "minggu": 20,
+  "tambah": 20
+ },
+ "perlu": [
+  "P29",
+  "P21",
+  "P17",
+  "P44",
+  "P31",
+  "P05",
+  "P03",
+  "P13",
+  "P20",
+  "P12",
+  "P37"
+ ],
+ "bagian_butir": 0.418,
+ "bagian_tbs": 0.217,
+ "rata_butir": 1.99,
+ "cek": 711,
+ "tbs_cek": 7110,
+ "mentah": 0.0037,
+ "kurang": 0.0256
+}

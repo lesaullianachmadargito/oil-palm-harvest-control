@@ -1,0 +1,10 @@
+sumber,kebun,pengamatan,pokok_contoh,tandan_terhitung,taksasi,realisasi,satuan,catatan,selisih,galat_baku,kali_galat,lewat_5_persen,lewat_2_galat
+"Lubis dan Lontoh, Bul. Agrohorti 4(2), 2016, Tabel 6 dan 7",Adolina,Senin,600,90,34893,31401.0,kg,,-0.1001,0.0972,-1.0298,True,False
+"Lubis dan Lontoh, Bul. Agrohorti 4(2), 2016, Tabel 6 dan 7",Adolina,Selasa,450,68,31912,24898.0,kg,,-0.2198,0.1117,-1.9672,True,False
+"Lubis dan Lontoh, Bul. Agrohorti 4(2), 2016, Tabel 6 dan 7",Adolina,Rabu,400,48,32866,33121.0,kg,,0.0078,0.1354,0.0573,False,False
+"Lubis dan Lontoh, Bul. Agrohorti 4(2), 2016, Tabel 6 dan 7",Adolina,Kamis,450,56,36770,36036.0,kg,,-0.02,0.125,-0.1596,False,False
+"Lubis dan Lontoh, Bul. Agrohorti 4(2), 2016, Tabel 6 dan 7",Adolina,Jumat,400,46,31060,25589.0,kg,,-0.1761,0.1387,-1.2699,True,False
+"Simanjuntak dan Yahya, Bul. Agrohorti 6(2), 2018, Tabel 2",Tinjowan,Blok 05 AL,189,22,6220,6800.0,kg,,0.0932,0.2004,0.4653,True,False
+"Simanjuntak dan Yahya, Bul. Agrohorti 6(2), 2018, Tabel 2",Tinjowan,Blok 05 AM,160,20,5101,5120.0,kg,,0.0037,0.2092,0.0178,False,False
+"Fackrurrozi dkk., Bul. Agrohorti 7(3), 2019, Tabel 2 dan 3",Rambutan,Tanam 2003,44,7,100,101.34,persen,Selisih memakai persen yang tertulis di artikel,0.0134,0.3466,0.0387,False,False
+"Fackrurrozi dkk., Bul. Agrohorti 7(3), 2019, Tabel 2 dan 3",Rambutan,Tanam 2014,176,52,100,109.26,persen,Selisih memakai persen yang tertulis di artikel,0.0926,0.1164,0.7955,True,False
